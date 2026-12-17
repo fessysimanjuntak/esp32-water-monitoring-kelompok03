@@ -1,18 +1,8 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Abaikan file rahasia yang berisi Wi-Fi password, Blynk Auth Token, atau kredensial broker
+firmware/secrets.h
+secrets.h
 
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# File sementara / sistem operasi
+.DS_Store
+Thumbs.db
+*.tmp
